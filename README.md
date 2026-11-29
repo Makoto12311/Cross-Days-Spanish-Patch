@@ -2,7 +2,7 @@
 
 ¡Hola a todos! Aquí tienen un parche en español para **Cross Days**. Estaré publicando actualizaciones aquí cada mes. Si quieren saber cómo instalarlo, les muestro paso a paso en el enlace del video de abajo:
 
-🎥 [Ver el Video Tutorial en YouTube](https://www.youtube.com/watch?v=Lj_SzgUv7-c&t=5s)
+🎥 [Ver el Video Tutorial en YouTube](https://www.youtube.com/watch?v=G_x3crAFt3I&t=4s)
 
 Descarga el parche abajo y sigue el tutorial.
 
