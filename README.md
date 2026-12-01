@@ -1,6 +1,6 @@
 # Cross Days Parche en Español (Spanish Patch)
 
-¡Hola a todos! Aquí tienen un parche en español para **Cross Days**. Estaré publicando actualizaciones aquí cada mes. Si quieren saber cómo instalarlo, les muestro paso a paso en el enlace del video de abajo:
+¡Hola a todos! Aquí tienen un parche en español para **Cross Days**. Ya lo he terminado, así que, si quieren saber cómo instalarlo, les ofrezco una guía paso a paso en el enlace al video que aparece más abajo:
 
 🎥 [Ver el Video Tutorial en YouTube](https://www.youtube.com/watch?v=G_x3crAFt3I&t=4s)
 
